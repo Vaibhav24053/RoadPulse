@@ -1,0 +1,23 @@
+{
+  "frontend": {
+    "framework": "Next.js",
+    "language": "TypeScript",
+    "version": ""
+  },
+  "backend": {
+    "framework": "Next.js (API routes)",
+    "language": "TypeScript",
+    "version": ""
+  },
+  "database": {
+    "system": "Postgres",
+    "orm": "Prisma",
+    "version": ""
+  },
+  "package_manager": "pnpm",
+  "testing": {
+    "unit": "vitest",
+    "e2e": "playwright"
+  },
+  "source_files": []
+}
